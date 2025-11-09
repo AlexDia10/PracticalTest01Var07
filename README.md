@@ -1,1 +1,2 @@
-# PracticalTest01Var07
+Diaconu Alexandra
+341C5
